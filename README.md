@@ -41,3 +41,4 @@ java -jar target/aws-cloud-asset-manager-1.0.0.jar upload ./path/to/file.pdf
 ```bash
 java -jar target/aws-cloud-asset-manager-1.0.0.jar serve 8080
 ```
+"# aws-cloud-asset-manager" 
